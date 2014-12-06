@@ -1,1 +1,1 @@
-Welcome to the com.iatspayments.civicrm wiki! Check out the Documentation Wiki (on your right). 
+Welcome to the com.iatspayments.civicrm wiki! Check out the [Documentation Wiki](https://github.com/iATSPayments/com.iatspayments.civicrm/wiki/Documentation).
