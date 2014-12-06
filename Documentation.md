@@ -1,8 +1,4 @@
-This com.iatspayments.civicrm transaction currently supports 20 different types of transactions in CiviCRM - with 1 additional one in beta status (UK Direct Debit).
-
-Documentation:
-
-When installed the extension lets you create the following type of Payment Processors:
+This com.iatspayments.civicrm transaction currently supports 20 different types of transactions in CiviCRM - with 1 additional one in beta status (UK Direct Debit). When installed the extension lets you create the following type of Payment Processors:
 
 ## 1.0 iATS Payments Credit Card
 ## 2.0 iATS Payments ACH/EFT
