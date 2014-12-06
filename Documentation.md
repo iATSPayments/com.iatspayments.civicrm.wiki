@@ -4,9 +4,9 @@ Documentation:
 
 When installed the extension lets you create the following type of Payment Processors:
 
-## 1.0 iATSPayments Credit Card
-## 2.0 iATSPayments ACH/EFT
-## 3.0 iATSPayments SWIPE
+## 1.0 iATS Payments Credit Card
+## 2.0 iATS Payments ACH/EFT
+## 3.0 iATS Payments SWIPE
 ### 3.1 SWIPE on backend:
 
 1. Create and set your Payment Processor of type iATSpayments SWIPE to default (Administer -> System Settings -> Payment Processor)
@@ -23,6 +23,6 @@ in 4.5.4 lines (367 - 369)
           //} 
 
 Working on something permanent (adding some parameter to say don't invoke credit card validation if expecting a long encrypted string) - but this will work - till then. 
-## 4.0 iATSPayments UK Direct Debit (as of 1.3.1 - soon to be released)
+## 4.0 iATS Payments UK Direct Debit (as of 1.3.1 - soon to be released)
 
 
