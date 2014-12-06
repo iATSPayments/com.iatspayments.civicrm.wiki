@@ -22,8 +22,8 @@ SWIPE on public contribution pages: To get SWIPE working on public contribution 
 
 in 4.5.4 lines (367 - 369)
 
-> //elseif (!empty($values['credit_card_number'])) { 
-> //$errors['credit_card_number'] = ts('Please enter a valid Card Number'); 
-> //}
+    //elseif (!empty($values['credit_card_number'])) { 
+    //$errors['credit_card_number'] = ts('Please enter a valid Card Number'); 
+    //}
 
 Working on something permanent (adding some parameter to say don't invoke credit card validation if expecting a long encrypted string) - but this will work - till then. 
