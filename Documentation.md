@@ -9,7 +9,7 @@ When installed the extension lets you create the following type of Payment Proce
 ## 3.0 iATS Payments SWIPE
 ### 3.1 SWIPE on backend:
 
-1. Create and set your Payment Processor of type iATSpayments SWIPE to default (Administer -> System Settings -> Payment Processor)
+1. Create and set your Payment Processor of type iATSpayments SWIPE to default (Administer -> System Settings -> Payment Processor)<br/>![Payment Processors](https://cloud.githubusercontent.com/assets/5340555/5328927/221b6188-7d52-11e4-9b86-cbcf9f279d99.jpg)
 1. Search for a Contact (or add a new one) and in their Contact Summary screen hit the Contributions Tab -> then hit: + Submit Credit Card Contribution
 1. Click in Encrypted -> SWIPE card -> add Expiration Date -> Save [transaction completed - confirmed monies are in iATSpayments.com]
 
