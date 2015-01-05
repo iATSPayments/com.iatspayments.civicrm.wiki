@@ -43,4 +43,4 @@ in 4.5.4 lines (367 - 369)
 Working on something permanent (adding some parameter to say don't invoke credit card validation if expecting a long encrypted string) - but this will work - till then. 
 ## 4.0 iATS Payments UK Direct Debit (as of 1.3.1 - soon to be released)
 
-https://cloud.githubusercontent.com/assets/5340555/5615874/850ff53e-94bc-11e4-868d-6a6d9d017cfa.png
+![](https://cloud.githubusercontent.com/assets/5340555/5615874/850ff53e-94bc-11e4-868d-6a6d9d017cfa.png)
