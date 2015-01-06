@@ -24,14 +24,15 @@ This com.iatspayments.civicrm transaction currently supports 20 different types 
 
 ![](https://cloud.githubusercontent.com/assets/5340555/5616064/2459a9b8-94be-11e4-84c7-2ef0c83cc744.png)
 
-When installed the extension lets you create the following type of Payment Processors:
-
 ## 1.0 iATS Payments Credit Card
+Create and set your Payment Processor of type iATS Payments Credit Card:
+![Payment Processors](https://cloud.githubusercontent.com/assets/5340555/5328927/221b6188-7d52-11e4-9b86-cbcf9f279d99.jpg)
+
 ## 2.0 iATS Payments ACH/EFT
 ## 3.0 iATS Payments SWIPE
 ### 3.1 SWIPE on backend:
 
-1. Create and set your Payment Processor of type iATSpayments SWIPE to default (Administer -> System Settings -> Payment Processors)<br/>![Payment Processors](https://cloud.githubusercontent.com/assets/5340555/5328927/221b6188-7d52-11e4-9b86-cbcf9f279d99.jpg)
+1. Create and set your Payment Processor of type iATSpayments SWIPE to default (Administer -> System Settings -> Payment Processors)<br/>
 1. Search for a Contact (or add a new one) and in their Contact Summary screen hit the Contributions Tab -> then hit: + Submit Credit Card Contribution
 1. Click in Encrypted -> SWIPE card -> add Expiration Date -> Save [transaction completed - confirmed monies are in iATSpayments.com]
 
