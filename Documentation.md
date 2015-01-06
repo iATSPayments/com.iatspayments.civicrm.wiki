@@ -3,18 +3,18 @@ To use this extension you must have an iATS Payments Account and have configured
 Talk to iATS Customer Care Customer Care to set up subaccounts for you and to check what kind of payments your account is currently set up for. 
 
 iATS Customer Care:
-Ph: 1.888.955.5455 (#1)
-UK Ph: 0808.234.0466
-Fax: 604.682.1715
-iatscs@iatspayments.com
+* Ph: 1.888.955.5455 (#1)
+* UK Ph: 0808.234.0466
+* Fax: 604.682.1715
+* iatscs@iatspayments.com
 
 Our recommended configuration would look something like this:
 
-2ABC01 account: configured to access via iATSpayments.com only (no WebServices) - full refund/journal capability - the works. Password is unique to the 01 account.
+* 2ABC01 account: configured to access via iATSpayments.com only (no WebServices) - full refund/journal capability - the works. Password is unique to the 01 account.
 
-2ABC80 account: subaccount configured to connected with iATS WebServices - can also access iATSpayments.com - but journal functionality only (no refund capability). The 80 account has a different password than the 01 account - use the 80(+) accounts to configure your Payment Processor(s) in CiviCRM.
+* 2ABC80 account: subaccount configured to connected with iATS WebServices - can also access iATSpayments.com - but journal functionality only (no refund capability). The 80 account has a different password than the 01 account - use the 80(+) accounts to configure your Payment Processor(s) in CiviCRM.
 
-2ABC81 etc - same as 2ABC80. If this was a school; a payment processor connecting to subaccount 80 could be cafeteria monies; 81 could be tuition deposits; 82 could be special event tickets, etc. Passwords for the 80, 81, 82 etc accounts can all be the same. 
+* 2ABC81 etc - same as 2ABC80. If this was a school; a payment processor connecting to subaccount 80 could be cafeteria monies; 81 could be tuition deposits; 82 could be special event tickets, etc. Passwords for the 80, 81, 82 etc accounts can all be the same. 
 
 ACH/EFT - if you want to be able to process ACH/EFT (Direct Debit) transactions you must also get your iATS account configured for that. 
 
