@@ -20,7 +20,11 @@ ACH/EFT - if you want to be able to process ACH/EFT (Direct Debit) transactions 
 
 NOTE: when selecting your Passwords - please note that special characters can cause issues in PHP applications, like this extension. 
 
-This com.iatspayments.civicrm transaction currently supports 20 different types of transactions in CiviCRM - with 1 additional one in beta status (UK Direct Debit). When installed the extension lets you create the following type of Payment Processors:
+This com.iatspayments.civicrm transaction currently supports 20 different types of transactions in CiviCRM + 1 additional one in beta status (UK Direct Debit). 
+
+![](https://cloud.githubusercontent.com/assets/5340555/5616064/2459a9b8-94be-11e4-84c7-2ef0c83cc744.png)
+
+When installed the extension lets you create the following type of Payment Processors:
 
 ## 1.0 iATS Payments Credit Card
 ## 2.0 iATS Payments ACH/EFT
@@ -42,5 +46,3 @@ in 4.5.4 lines (367 - 369)
 
 Working on something permanent (adding some parameter to say don't invoke credit card validation if expecting a long encrypted string) - but this will work - till then. 
 ## 4.0 iATS Payments UK Direct Debit (as of 1.3.1 - soon to be released)
-
-![](https://cloud.githubusercontent.com/assets/5340555/5616064/2459a9b8-94be-11e4-84c7-2ef0c83cc744.png)
