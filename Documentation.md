@@ -39,5 +39,4 @@ Create and set your Payment Processor of type iATS Payments Credit Card:
 ### 3.2 SWIPE on public contribution pages: 
 * To get SWIPE working on public contribution pages a small patch must be applied to your CiviCRM core. Please let your system administrator know - patches for 4.4.x and 4.5.x can be found in this extension's repository. 
 
-Working on something permanent (adding some parameter to say don't invoke credit card validation if expecting a long encrypted string) - but this will work - till then. 
 ## 4.0 iATS Payments UK Direct Debit (as of 1.3.1)
