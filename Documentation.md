@@ -20,7 +20,7 @@ ACH/EFT - if you want to be able to process ACH/EFT (Direct Debit) transactions 
 
 NOTE: when selecting your Passwords - please note that special characters can cause issues in PHP applications, like this extension. 
 
-This com.iatspayments.civicrm transaction currently supports 20 different types of transactions in CiviCRM + 1 additional one in beta status (UK Direct Debit). 
+This com.iatspayments.civicrm transaction currently supports 20 different types of transactions in CiviCRM + 1 additional one in beta status (UK Direct Debit). Below is a summary of the test matrix results:
 
 ![](https://cloud.githubusercontent.com/assets/5340555/5616064/2459a9b8-94be-11e4-84c7-2ef0c83cc744.png)
 
