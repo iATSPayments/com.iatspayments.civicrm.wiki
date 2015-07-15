@@ -27,7 +27,7 @@ Before you import: backup your civicrm_contribution_recur table - and while you'
 
 5. Once imported into the civicrm_contribution_recur table - move your tokens to the civicrm_iats_customer_code table 
 
-NSERT INTO civicrm_iats_customer_codes (customer_code, expiry, cid, recur_id)
+INSERT INTO civicrm_iats_customer_codes (customer_code, expiry, cid, recur_id)
 SELECT processor_id, cycle_day, contact_id, id
 FROM civicrm_contribution_recur
 WHERE cycle_day!=1
