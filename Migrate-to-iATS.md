@@ -18,6 +18,9 @@ If your uploading credit card data iATS will automatically check for you if thes
 4. Install Fuzion's: git clone https://github.com/eileenmcnaughton/nz.co.fuzion.csvimport.git
 Best to clone directly from GitHub (has a menu bug fix). After you've installed this extension - your CiviCRM menu has a new button on the right:
 ![CSV import button](https://cloud.githubusercontent.com/assets/5340555/8704339/9337254c-2adf-11e5-8620-2b1abbc8f8dd.png )
+
+Hit this button to see this:
+![CSV import GUI](https://cloud.githubusercontent.com/assets/5340555/8704451/3f431238-2ae0-11e5-8acc-06ff866c4fc9.png)
 If you're using this on 4.4 - you can expose the ContributionRecur table by adding this to the code:
 
 Before you import: backup your civicrm_contribution_recur table - and while you're at it your civicrm_iats_customer_code table.
