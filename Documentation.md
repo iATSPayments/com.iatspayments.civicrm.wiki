@@ -22,7 +22,8 @@ NOTE: when selecting your Passwords - please note that special characters can ca
 
 This com.iatspayments.civicrm transaction currently supports 20 different types of transactions in CiviCRM + 1 additional one in beta status (UK Direct Debit). Below is a summary of the test matrix results:
 
-![](https://cloud.githubusercontent.com/assets/5340555/5616064/2459a9b8-94be-11e4-84c7-2ef0c83cc744.png)
+![iats_test_matrix_1 4 1](https://cloud.githubusercontent.com/assets/5340555/9838011/5b4a8ab6-5a0f-11e5-8c5b-a4993cf325fd.png)
+![iats_test_matrix_1 4 1p2](https://cloud.githubusercontent.com/assets/5340555/9838010/5b466292-5a0f-11e5-9e26-064141dbdf5c.png)
 
 ## 1.0 iATS Payments Credit Card
 Create and set your Payment Processor of type iATS Payments Credit Card:
