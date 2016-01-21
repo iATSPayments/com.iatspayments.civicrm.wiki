@@ -30,4 +30,13 @@ By default, the extension will retry non-critical failed contributions three tim
 
 Note that on it's own, this might pick up a few contributions from cards that failed for reasons like being over limit that might get fixed on their own. But it'll be more valuable if you also schedule in some staff time to follow up with contributor cards that have failed. The failures will leave behind failed contribution records that record the message from iATS Payments.
 
+## Cycle Day
+
+If you use the fixed schedule,then the day of the month of that schedule will get put into the cycle_day field of the recurring contribution record. It's redundant piece of information, but useful if you want to distinguish your catch-up runs from your on-time runs, using a parameter like "cycle_day=22"
+
+That cycle day is also handy when generating reports.
+
+## Ignore Membership
+
+By default, the recurring contribution job will make the recurring contribution a membership payment of the same membership that the 'original' contribution was. If you don't want this, use the "ignoremembership=1" option.
 
