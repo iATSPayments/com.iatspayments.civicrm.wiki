@@ -8,7 +8,7 @@ To do this, you'll need access to your system cron. First, disable the default s
 
 Instead run a cron that only triggers this job, at the specific time you'd like. With Drupal, you could use a line like this in your crontab:
 
-    0 6 * * * /usr/bin/php /usr/local/bin/drush/drush.php --root='<your document root>' --uri='<your website base url>' -u 1 cvapi job.recurringgenerate
+    0 6 * * * /usr/bin/php /usr/local/bin/drush/drush.php --root='<your document root>' --uri='<your website base url>' -u 1 cvapi job.iatsrecurringcontributions
 
 But wait ...
 
