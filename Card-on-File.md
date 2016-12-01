@@ -1,3 +1,5 @@
+This page describes functionality specific to the iATS extension, i.e. administrative updating of credit card details for recurring contributions. For the implementation of a similar, CiviCRM functionality called 'Update recurring billing information', which applies to both administrators as well as a self-service function for card-holders, see this page.
+
 Credit card data is not stored in CiviCRM. But the iATS extension instead keeps track of the corresponding iATS "Client Code", a unique identifier for the card data stored on the iATS server. The generic name for this "client code" is 'token', which will sometimes be used interchangeably.
 
 The "Card on File" functions are things you can do within CiviCRM with that card data, accessed using the client code.
