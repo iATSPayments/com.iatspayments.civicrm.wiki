@@ -11,3 +11,5 @@ To enable this functionality, you first need to visit your iATS extension settin
 The main value of this functionality is to provide self-serve card update options to recurring contributors, and the overlapping functionality for administrators is confusing, so we'll be tidying that up in future versions. 
 
 Note that this extension is not responsible for the core functionality, only for the iATS-specific implementation of the update function.
+
+You can see here https://civicrm.stackexchange.com/questions/11339/editing-recurring-contributions-without-user-login a discussion and instructions about how to provide the link to your constituents.
