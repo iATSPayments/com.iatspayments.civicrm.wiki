@@ -16,17 +16,17 @@ But wait ...
 
 If you use the fixed schedules feature of the iATS extension (i.e. restricting recurring contributions to only the 22nd of the month, for example), you don't need to run your crontab every day. Normally, the fixed schedule functionality will mean that on other days no recurring contributions will be triggered, but you might was well be sure and not have to worry, using, for example, this kind of crontab entry:
 
-    0 6 22 * * /usr/bin/php /usr/local/bin/drush/drush.php --root='<your document root>' --uri='<your website base url>' -u 1 cvapi job.recurringgenerate
+    0 6 22 * * /usr/bin/php /usr/local/bin/drush/drush.php --root='<your document root>' --uri='<your website base url>' -u 1 cvapi job.iatsrecurringcontributions
 
 Or if you were using more than one day, e.g. the 7th and the 22nd:
 
-    0 6 7,22 * * /usr/bin/php /usr/local/bin/drush/drush.php --root='<your document root>' --uri='<your website base url>' -u 1 cvapi job.recurringgenerate
+    0 6 7,22 * * /usr/bin/php /usr/local/bin/drush/drush.php --root='<your document root>' --uri='<your website base url>' -u 1 cvapi job.iatsrecurringcontributions
 
 ## Catchup Mode
 
 By default, the extension will retry non-critical failed contributions three times before advancing the next scheduled contribution date. So if you're using the fixed schedule and using a crontab like the above, you'll also want to add some crontab entries to try and catch up with the ones that don't go through on the assigned day. But you also may want those to show the original, intended contribution date of when it was supposed to go through, so you don't mess up your schedule and lose a month's contribution from these. To support that option, there's a switch called "catchup", which sets the receive date of the contribution to when it was supposed to go through (i.e. the value of the field called "next_sched_contribution_date"), and also calculates the new next scheduled contribution date from this back-dated receive date. Here's what that might like, running a catchup job two days after the initial one.
 
-    0 6 9,24 * * /usr/bin/php /usr/local/bin/drush/drush.php --root='<your document root>' --uri='<your website base url>' -u 1 cvapi job.recurringgenerate catchup=1
+    0 6 9,24 * * /usr/bin/php /usr/local/bin/drush/drush.php --root='<your document root>' --uri='<your website base url>' -u 1 cvapi job.iatsrecurringcontributions catchup=1
 
 Note that on it's own, this might pick up a few contributions from cards that failed for reasons like being over limit that might get fixed on their own. But it'll be more valuable if you also schedule in some staff time to follow up with contributor cards that have failed. The failures will leave behind failed contribution records that record the message from iATS Payments.
 
