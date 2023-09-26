@@ -40,3 +40,10 @@ That cycle day is also handy when generating reports.
 
 By default, the recurring contribution job will make the recurring contribution a membership payment of the same membership that the 'original' contribution was. If you don't want this, use the "ignoremembership=1" option.
 
+## Stale Schedules
+
+To avoid running recurring contributions that haven't run for a long time unexpectedly, i.e. if their next scheduled recurring contribution is far in the past, there's a configurable setting called stale_limit, defaulting to 7 (days). If you expect to run schedules that might be staler than that, you can modify it via the job ui.
+
+## Failsafe Limit
+
+To avoid triggering a mass of recurring errors by mistake (e.g. a mistaken restore of data from several months previous ...), you can add failsafe_limit=n to the configuration of the job. By default, this feature is not enabled (same behaviour if you set it to 0). If you set it to 10 for example, then if you have more than 10 stale schedules about to generate payments, it'll abort the whole job before running any of them.
